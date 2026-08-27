@@ -1,0 +1,99 @@
+@import 'tailwindcss';
+
+/* ---------------------------------------------------------------------- */
+/* Design tokens — Perfil principal                                       */
+/* ---------------------------------------------------------------------- */
+@theme {
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+  --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+  --font-kids: 'Baloo 2', ui-rounded, system-ui, sans-serif;
+
+  /* Brand primary — vermelho GZH */
+  --color-brand-50: #fdf2f2;
+  --color-brand-100: #fce2e1;
+  --color-brand-300: #ef9491;
+  --color-brand-400: #e5615c;
+  --color-brand-500: #d5261f;
+  --color-brand-600: #b81d18;
+  --color-brand-700: #8f1814;
+
+  /* Ink — quase preto (texto, status bar, mini-player, wordmark) */
+  --color-ink-50: #f4f4f3;
+  --color-ink-100: #e5e4e1;
+  --color-ink-300: #9d9a94;
+  --color-ink-500: #58544c;
+  --color-ink-700: #2c2925;
+  --color-ink-800: #201d1a;
+  --color-ink-900: #171310;
+
+  /* Paper — fundo neutro claro */
+  --color-paper-0: #ffffff;
+  --color-paper-50: #faf8f5;
+  --color-paper-100: #f2efe9;
+  --color-paper-200: #e7e2d8;
+
+  /* Erva — verde (tags regionais/agro, accent secundário) */
+  --color-erva-100: #e1efdd;
+  --color-erva-500: #3f7d3a;
+  --color-erva-600: #2f5f2b;
+
+  /* Prenda — dourado (Clube de Assinantes) */
+  --color-prenda-100: #f9edcf;
+  --color-prenda-400: #dba53b;
+  --color-prenda-500: #bd8623;
+  --color-prenda-600: #96691a;
+
+  /* Meu Time — só dentro do seletor de Esportes */
+  --color-gremio-500: #12395e;
+  --color-gremio-600: #0b2643;
+  --color-inter-500: #c8102e;
+  --color-inter-600: #9c0c23;
+
+  /* -------------------------------------------------------------------- */
+  /* Design tokens — GZH Kids (paleta e tipografia à parte)                */
+  /* -------------------------------------------------------------------- */
+  --color-kids-sky-50: #eef8ff;
+  --color-kids-sky-100: #d9f0ff;
+  --color-kids-sky-300: #8ed4f8;
+  --color-kids-sky-500: #35a7e8;
+  --color-kids-sky-600: #1c86c4;
+  --color-kids-sun-100: #fff4cf;
+  --color-kids-sun-300: #ffdf7e;
+  --color-kids-sun-400: #ffc933;
+  --color-kids-sun-500: #f5a623;
+  --color-kids-ink: #1d3557;
+}
+
+/* ---------------------------------------------------------------------- */
+/* Base                                                                    */
+/* ---------------------------------------------------------------------- */
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-ink-900);
+  color: var(--color-ink-900);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
